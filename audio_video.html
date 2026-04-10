@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Audio and Video</title>
+  </head>
+  <body>
+    <h2>Audio and Video file integration</h2>
+
+    <!--audio tag attributes:
+        controls → Shows play, pause, volume buttons
+        autoplay → Starts playing automatically
+        loop → Repeats audio continuously
+        muted → Mutes audio by default
+        preload → Loads audio before playing (auto, metadata, none)-->
+    <audio
+      src="assets/media/Ektukhani Mon ｜ Full Song ｜ Daagi ｜ Afran Nisho,Tama｜ Tahsan,Masha ｜ Shihab S ｜ SVF Alpha-i｜ Chorki.mp3"
+      controls
+    ></audio>
+    <br />
+    <br />
+    <audio controls loop preload="none">
+      <source
+        src="assets/media/Djo - 'End of Beginning' (live at Laneway 2025).mp3"
+        type="audio/mpeg"
+      />
+      Your browser does not support the audio element.
+    </audio>
+    <br />
+    <br />
+
+    <!--video tag attributes:
+        controls → Shows play, pause, volume buttons
+        autoplay → Starts playing automatically
+        loop → Repeats video continuously
+        muted → Mutes video by default
+        preload → Loads video before playing (auto, metadata, none)-->
+
+    <video controls loop preload="metadata" width="320" height="240">
+      <source
+        src="assets/media/Ellie Goulding - Love Me Like You Do (Official Video).mp4"
+        type="video/mp4"
+      />
+      Your browser does not support the video tag.
+    </video>
+    <br />
+    <br />
+
+    <iframe
+      width="560"
+      height="315"
+      src="https://www.youtube.com/embed/3fTHK7Gmfb8?si=pN9uNtSrEHysmWbD"
+      title="YouTube video player"
+      frameborder="0"
+      allow="
+        accelerometer;
+        autoplay;
+        clipboard-write;
+        encrypted-media;
+        gyroscope;
+        picture-in-picture;
+        web-share;
+      "
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe>
+  </body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>More about Forms</title>
+    <style>
+      label {
+        display: block;
+        margin-bottom: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>More about Forms</h1>
+
+      <form>
+        <label for="name"
+          >Your Name:
+          <input
+            type="text"
+            placeholder="Enter Your Name"
+            id="name"
+            name="name"
+        /></label>
+        <label for="email"
+          >Your Email:
+          <input
+            type="email"
+            placeholder="Enter your Email"
+            id="email"
+            name="email"
+          />
+        </label>
+
+        <fieldset>
+          <legend>Pick a Job</legend>
+          <label for="electrical"
+            ><input
+              type="radio"
+              id="electrical"
+              name="Job"
+              value="Electrical"
+            />
+            Electrical Engineer</label
+          >
+          <label for="mechanical"
+            ><input
+              type="radio"
+              id="mechanical"
+              name="Job"
+              value="Mechanical"
+            />
+            Mechanical Engineer</label
+          >
+        </fieldset>
+
+        <fieldset>
+          <legend>Instructions</legend>
+          <textarea name="instructions" id="instructions" placeholder="Enter any additional instructions..." cols="30" rows="5"></textarea>
+        </fieldset>
+      </form>
+    </main>
+  </body>
+</html>
