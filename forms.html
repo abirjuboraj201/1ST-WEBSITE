@@ -10,8 +10,25 @@
         margin-bottom: 10px;
       }
     </style>
+    <link rel="stylesheet" href="styles/style.css">
   </head>
   <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="forms.html">More Forms</a></li>
+          <li>
+            <a href="audio_video.html">Audio & Video</a>
+            <ul class="dropdown">
+              <li><a href="forms.html">More Forms</a></li>
+              <li><a href="audio_video.html">Audio & Video</a></li>
+              <li><a href="form.html">Form</a></li>
+            </ul>
+          </li>
+          <li><a href="form.html">Form</a></li>
+        </ul>
+      </nav>
+    </header>
     <main>
       <h1>More about Forms</h1>
 
@@ -58,7 +75,13 @@
 
         <fieldset>
           <legend>Instructions</legend>
-          <textarea name="instructions" id="instructions" placeholder="Enter any additional instructions..." cols="30" rows="5"></textarea>
+          <textarea
+            name="instructions"
+            id="instructions"
+            placeholder="Enter any additional instructions..."
+            cols="30"
+            rows="5"
+          ></textarea>
         </fieldset>
       </form>
     </main>
